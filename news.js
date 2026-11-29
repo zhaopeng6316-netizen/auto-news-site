@@ -1,49 +1,154 @@
 // 由 update_news.ps1 自动生成，请勿手改
 window.AUTO_PULSE_NEWS = {
-    "updated":  "2026-11-28T00:00:42.0024284Z",
+    "updated":  "2026-11-29T00:00:36.0076573Z",
     "count":  45,
     "foreign_count":  22,
     "featured_count":  5,
-    "review_count":  0,
-    "dropped":  763,
+    "review_count":  1,
+    "dropped":  696,
     "items":  [
                   {
-                      "summary":  "哈弗H6再度亮相工信部申报目录？ \u0026nbsp;\u0026nbsp; 汽车之家",
+                      "summary":  "工信部发布汽车改装管理办法征求意见稿 列出首批43项改装项目 \u0026nbsp;\u0026nbsp; 网通社",
                       "image":  "images/fallback_1.png",
-                      "reason":  "产品级，官方发布，有新数据，聚焦政策",
+                      "reason":  "产品级，官方发布，全网首发，聚焦政策",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "哈弗H6再度亮相工信部申报目录？ - 汽车之家",
+                      "title":  "工信部发布汽车改装管理办法征求意见稿 列出首批43项改装项目 - 网通社",
                       "tags":  [
                                    "政策"
                                ],
                       "category":  "新车",
                       "source":  "工信部/中汽协/乘联会/市监总局",
                       "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91SVV1NEl5U3BUeEhHWHBTMTV3Y2stUEVvT3RESHVwVEtKM29OajhEV1B1SmpoTDZoNk1IeE1iN1J3U1ROcjNGanVlNzdRbUtZNTZFaHJ2OEs?oc=5",
+                      "link":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pS2tLb3p0OXFKMjFfZm9IRm5lT1VRbnByclNDa0t6T0Nud19xSW5oUlZmTlEtU0pYYzFycDhYc1gtQjJJSnVhSlQ5S3Y4MG5XOUJMLU95R01OZw?oc=5",
                       "date":  "2026-11-25",
                       "score":  3
                   },
                   {
-                      "summary":  "IT之家 11 月 27 日消息，奇瑞旗下捷途汽车今日宣布，捷途环游者 EV 全球上市 48 小时突破 20,000 台。 官方此前还曾宣布，捷途环游者 EV 上市 20 小时大定破 10,000 台",
-                      "image":  "images/aa1ec2756fb5.jpg",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "summary":  "IT之家 11 月 28 日消息，11 月 24 日，保时捷在官方微博宣布，保时捷首款纯电动双门公路跑车 —— 全新纯电动 718 Boxster 量产车型研发已进入最后冲刺阶段，将于 2027 年第",
+                      "image":  "images/efaf8a1bf175png",
+                      "reason":  "行业级，媒体报道，全网首发，聚焦新车",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "奇瑞捷途环游者 EV 上市 48 小时订单突破 2 万台，8.99 万元起",
+                      "title":  "保时捷首款纯电动双门公路跑车明年 Q1 全球首发，全新 718 Boxster 冲刺量产",
                       "tags":  [
-                                   "上市"
+                                   "新车"
                                ],
                       "category":  "新车",
                       "source":  "IT之家",
                       "gradeCategory":  "新车",
-                      "link":  "https://www.ithome.com/1/033/719.htm",
+                      "link":  "https://www.ithome.com/1/033/943.htm",
+                      "date":  "2026-11-28",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "“计划赶不上变化”！ 多家电池新能源上市公司扩产节奏紧急调整 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_3.png",
+                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "“计划赶不上变化”！ 多家电池新能源上市公司扩产节奏紧急调整 - 盖世汽车",
+                      "tags":  [
+                                   "上市",
+                                   "电池"
+                               ],
+                      "category":  "新车",
+                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RY2FwMFhUMVR5LXlCTmc1cjE4M1cwOXlnbjVQcUxnWW5fdEVreDJqLUtrV0M0QUVBVnloVi1aWUNsNk9NZWxtUVVrbldvcWVl?oc=5",
                       "date":  "2026-11-27",
                       "score":  3
                   },
                   {
+                      "summary":  "小鹏服务及其他业务毛利贡献回落，车企通过技术、换电与海外合资合作拓展收入 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_4.png",
+                      "reason":  "企业级，权威媒体，有新角度，聚焦技术",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "小鹏服务及其他业务毛利贡献回落，车企通过技术、换电与海外合资合作拓展收入 - 虎嗅网",
+                      "tags":  [
+                                   "小鹏"
+                               ],
+                      "category":  "技术",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "技术",
+                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81cGFpMkdCbEZrcWVuM1ZIZ0RsR2ptWGhFVkw4bFVqYUNXU1ZhYTRnTmdCY2ZMc1JndW5FNEY0SURDb0hoZ1Fna09uZVgySHlyNnphVA?oc=5",
+                      "date":  "2026-11-20",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "小鹏科技日—IRON机器人即将量产/明年推出YOYO-01 \u0026nbsp;\u0026nbsp; 太平洋汽车",
+                      "image":  "images/fallback_5.png",
+                      "reason":  "行业级，媒体报道，有新数据，聚焦其他",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "小鹏科技日—IRON机器人即将量产/明年推出YOYO-01 - 太平洋汽车",
+                      "tags":  [
+                                   "小鹏"
+                               ],
+                      "category":  "行业",
+                      "source":  "懂车帝/太平洋汽车/易车",
+                      "gradeCategory":  "其他",
+                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13N2JpMFV3aHFZYjJJWXROY0RlWkhtSElsYXZXRXlYWDdoQVFoR1loNXQ5ZmlLVHFoNS1DZDZaZnVtQ0lMNnluYVJGQVpMbkY3c054bWxVMnlOWEhUOUE?oc=5",
+                      "date":  "2026-11-25",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "新车发布没减少？看来大家依然焦虑 \u0026nbsp;\u0026nbsp; 36Kr",
+                      "image":  "images/fallback_6.png",
+                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "新车发布没减少？看来大家依然焦虑 - 36Kr",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新车",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Jb3FTV1RmYUFLUng5cjBvZEF5NHBWSEpzQlFWdlJEamprWlpxTVhvZDlXb2NZSVk2Ymg3d0pSVllIUVFLX2EyT3JNay03QQ?oc=5",
+                      "date":  "2026-11-23",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "新款小米汽车完成工信部申报 \u0026nbsp;\u0026nbsp; Sohu",
+                      "image":  "images/fallback_7.png",
+                      "reason":  "产品级，官方发布，有新角度，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "新款小米汽车完成工信部申报 - Sohu",
+                      "tags":  [
+                                   "小米"
+                               ],
+                      "category":  "行业",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "政策",
+                      "link":  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wUnpDb3pWY3RGWHdaNVRrQXRIbmFzQzZqT1U1ZWVyUklRanNFTnozZ1o3YmtmaXhHZTgyZDhPTGtscFFLZThBS1dxc3VacE1uRFE?oc=5",
+                      "date":  "2026-11-26",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "IT之家 11 月 28 日消息，五菱品牌与市场总监 @思行Si-Hang 今日宣布， 华境 S 大五座 SUV 将在下个月正式上市 （具体日期暂未公布）。 据IT之家此前报道， 华境 S 已于 11",
+                      "image":  "images/b1f3ce471889png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "华境 S 五座版 SUV 官宣下个月上市，标配华为乾崑智驾 ADS 5 Pro 与宁德时代电芯",
+                      "tags":  [
+                                   "华为",
+                                   "上市",
+                                   "智驾"
+                               ],
+                      "category":  "新车",
+                      "source":  "IT之家",
+                      "gradeCategory":  "新车",
+                      "link":  "https://www.ithome.com/1/033/959.htm",
+                      "date":  "2026-11-28",
+                      "score":  3
+                  },
+                  {
                       "summary":  "小鹏汽车仲亮：固态电池产业化或“先机器人、后飞行汽车、再汽车” \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_3.png",
+                      "image":  "images/fallback_9.png",
                       "reason":  "行业级，权威媒体，有新角度，聚焦技术",
                       "lang":  "zh",
                       "tier":  "library",
@@ -61,25 +166,25 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "小鹏科技日—IRON机器人即将量产/明年推出YOYO-01 \u0026nbsp;\u0026nbsp; 太平洋汽车",
-                      "image":  "images/fallback_4.png",
-                      "reason":  "行业级，媒体报道，有新数据，聚焦其他",
+                      "summary":  "中国汽车消费服务业白皮书发布：懂车帝等平台推动二手车“信任交易”_产经_资讯频道 \u0026nbsp;\u0026nbsp; 信阳新闻网",
+                      "image":  "images/fallback_10.png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "小鹏科技日—IRON机器人即将量产/明年推出YOYO-01 - 太平洋汽车",
+                      "title":  "中国汽车消费服务业白皮书发布：懂车帝等平台推动二手车“信任交易”_产经_资讯频道 - 信阳新闻网",
                       "tags":  [
-                                   "小鹏"
+                                   "新车"
                                ],
-                      "category":  "行业",
+                      "category":  "新车",
                       "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "其他",
-                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13N2JpMFV3aHFZYjJJWXROY0RlWkhtSElsYXZXRXlYWDdoQVFoR1loNXQ5ZmlLVHFoNS1DZDZaZnVtQ0lMNnluYVJGQVpMbkY3c054bWxVMnlOWEhUOUE?oc=5",
-                      "date":  "2026-11-25",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnZTE4dUxqc0d0Z0MyRlJoLThnWkNPUnRhYks0ZjZEVmRpMW5wOU1VUERDTHN6U213VzZsTUtjTVlSWldVMGV4VGVKeXFpM29oUW1PTHJ3NDl5dnI4?oc=5",
+                      "date":  "2026-11-23",
                       "score":  3
                   },
                   {
                       "summary":  "阿维塔广州车展新车阵容 阿维塔T09量产版将全球首秀 \u0026nbsp;\u0026nbsp; 易车",
-                      "image":  "images/fallback_5.png",
+                      "image":  "images/fallback_11.png",
                       "reason":  "行业级，权威媒体，有新数据，聚焦其他",
                       "lang":  "zh",
                       "tier":  "featured",
@@ -95,60 +200,25 @@ window.AUTO_PULSE_NEWS = {
                       "score":  4
                   },
                   {
-                      "summary":  "德国整车产量维持高位，零部件供应商订单短缺与投资外移加剧 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_6.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦其他",
+                      "summary":  "易车携手荣耀YOYO深化合作 汽车 AI 体验持续迭代 \u0026nbsp;\u0026nbsp; 凤凰网财经",
+                      "image":  "images/fallback_12.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦企业",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "德国整车产量维持高位，零部件供应商订单短缺与投资外移加剧 - 虎嗅网",
+                      "title":  "易车携手荣耀YOYO深化合作 汽车 AI 体验持续迭代 - 凤凰网财经",
                       "tags":  [
-                                   "其他"
+                                   "企业"
                                ],
                       "category":  "行业",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "其他",
-                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56a2ZKSU1HUi1zZlY4TFd5eDR3TzJueTN6U3FPcVFCeUFOUHFBY1hWZ1hPYUJocTRHRUVuV3U5SzJ4RlpvU05kNkdMQmpxN0Z6Y0NRZg?oc=5",
-                      "date":  "2026-11-14",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "市场监管总局通报不法分子假借汽车召回名义实施网络诈骗 \u0026nbsp;\u0026nbsp; 网通社",
-                      "image":  "images/fallback_7.png",
-                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "市场监管总局通报不法分子假借汽车召回名义实施网络诈骗 - 网通社",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VZjFJclRpaGpxVU5jSU1Nd0FSZUtldDRhLXh2UmduRFVHNkozN3ZhNWl0X3lNUDlOb2s5ZGRrSHJwazlNUWFnbGZvTVlkUEJUTTRMY3NQNlhndW8?oc=5",
+                      "source":  "懂车帝/太平洋汽车/易车",
+                      "gradeCategory":  "企业",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9naFVweUdWWHJjZkRRbkRibzE2eUp3NnRxWnFUTDNLUTlKMXp2MDJldnhVWjljSnlpa21TOUoyZkxGa0EzVTByRDhjb2MzYzlZ?oc=5",
                       "date":  "2026-11-17",
                       "score":  3
                   },
                   {
-                      "summary":  "IT之家 11 月 27 日消息，支付宝今日发布“支付宝车载助手 3.0”，官方称其为 AI 原生车载智能体，让汽车座舱从“会聊天”升级到“能办事”。 IT之家从官方信息获悉，目前已有 80 多个汽车",
-                      "image":  "images/631a16f3aab0gif",
-                      "reason":  "企业级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "支付宝车载助手 3.0 与 80 多家车企达成定点合作，含比亚迪、理想、奇瑞等",
-                      "tags":  [
-                                   "比亚迪",
-                                   "理想"
-                               ],
-                      "category":  "新车",
-                      "source":  "IT之家",
-                      "gradeCategory":  "新车",
-                      "link":  "https://www.ithome.com/1/033/625.htm",
-                      "date":  "2026-11-27",
-                      "score":  3
-                  },
-                  {
                       "summary":  "人事变动 | 佛瑞亚海拉中国区电子业务换帅， 万千将接任白彬毅 \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_9.png",
+                      "image":  "images/fallback_13.png",
                       "reason":  "企业级，权威媒体，有新角度，聚焦其他",
                       "lang":  "zh",
                       "tier":  "library",
@@ -164,162 +234,8 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "Jeep 携手Momenta ，全地形智驾来了，首款合作车型明年量产 \u0026nbsp;\u0026nbsp; 太平洋汽车",
-                      "image":  "images/fallback_10.png",
-                      "reason":  "行业级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "Jeep 携手Momenta ，全地形智驾来了，首款合作车型明年量产 - 太平洋汽车",
-                      "tags":  [
-                                   "智驾"
-                               ],
-                      "category":  "智能驾驶",
-                      "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMmhraWlHTHVLLXBlU3dvem9nZkFGSnlZS1N0c2pxOFlZaWx5Z1hVUDVjTmhKeUF2WEZnQU5LZUo5ODY2MVZqVnFHdUJ4VC1uSENjYnBZak13bFdDdFE?oc=5",
-                      "date":  "2026-11-25",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "全新一代雷克萨斯ES纯电版将于11月22日上市 下订同步开启 \u0026nbsp;\u0026nbsp; 易车",
-                      "image":  "images/fallback_11.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "全新一代雷克萨斯ES纯电版将于11月22日上市 下订同步开启 - 易车",
-                      "tags":  [
-                                   "上市"
-                               ],
-                      "category":  "新车",
-                      "source":  "第一财经/界面/汽车之家/易车",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQVY0WlJyalM0N0RTLWQ3aHowaHFoalJSU2h0WWN5RFJqc2FXUDFlQnVxcl9xNmxCT3JVbG5aUmlCa1RSUFZ5VjFzQWNtSHNqVW9RbTJLUQ?oc=5",
-                      "date":  "2026-11-20",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "事关汽车召回，市场监管总局提醒！ \u0026nbsp;\u0026nbsp; 证券之星",
-                      "image":  "images/fallback_12.png",
-                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "事关汽车召回，市场监管总局提醒！ - 证券之星",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyQ2F4MldPWmU5MVNkRlhWcW5uQWhvLXhmbkpNSlNTbktEUnAtd1hUbXkzOHVfRmFjWlhBbW5iVnN2LWZOb0JMaElPb3Y4VnFvMFRodi0zelBVSktrV1E1Qg?oc=5",
-                      "date":  "2026-11-17",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "IT之家 11 月 27 日消息，长城汽车今日在广州车展发布 Hi-HEV 混动架构，官方称其为“全球首个量产大电量真智能 HEV 架构”，首搭车型魏牌高山 8 已量产落地。 官方介绍称，Hi-HEV",
-                      "image":  "images/6aa656c66654png",
-                      "reason":  "行业级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "长城发布全球首个量产大电量真智能 HEV 架构“Hi-HEV”：电池容量翻 2-3 倍，首搭魏牌高山 8",
-                      "tags":  [
-                                   "电池"
-                               ],
-                      "category":  "新车",
-                      "source":  "IT之家",
-                      "gradeCategory":  "新车",
-                      "link":  "https://www.ithome.com/1/033/623.htm",
-                      "date":  "2026-11-27",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "华为发布辅助驾驶新品牌“星驰”，明年将有超10 款搭载车型上市 \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_14.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "华为发布辅助驾驶新品牌“星驰”，明年将有超10 款搭载车型上市 - 盖世汽车",
-                      "tags":  [
-                                   "华为",
-                                   "上市"
-                               ],
-                      "category":  "新车",
-                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hS1pNX3RGeXJHNE9EX1RhSnhWUTJ0dnB5amgwSDd5dDdiQlotTWVjYjFxT0w0YV9uY3dSTExUeU85bkRNd2RINXAwZHM5TTFh?oc=5",
-                      "date":  "2026-11-26",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "小米汽车三季度收入同比降19.9%，SU7 Ultra交付占比下滑引发高端品牌战略讨论 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_15.png",
-                      "reason":  "企业级，权威媒体，有新数据，聚焦企业",
-                      "lang":  "zh",
-                      "tier":  "featured",
-                      "title":  "小米汽车三季度收入同比降19.9%，SU7 Ultra交付占比下滑引发高端品牌战略讨论 - 虎嗅网",
-                      "tags":  [
-                                   "小米"
-                               ],
-                      "category":  "行业",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbVBuUklYNzRldERPT05sdU0xMGV6M184SURyX0o1d0Jhby1RZDBMUXRITzFLazhqQzlFak81dVlnODRJWU03NHdGb202V2Z5b21Sdw?oc=5",
-                      "date":  "2026-11-25",
-                      "score":  4
-                  },
-                  {
-                      "summary":  "不再发布对比测试内容？懂车帝回应：系针对汽车创作者的规则更新 \u0026nbsp;\u0026nbsp; 京报网",
-                      "image":  "images/fallback_16.png",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "不再发布对比测试内容？懂车帝回应：系针对汽车创作者的规则更新 - 京报网",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NRHp1dWVpX1dPRmU4am9CeHViOGdnZ2l1LWJNajhQQy1YU2hfY1d5Szl2OVJWWXVnYmVNaXltUXR3OFd0MTZCU08yVm82ak5HXy1oOFVCUlU4Vm9ob2c?oc=5",
-                      "date":  "2026-11-23",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "北汽新能源3.89亿元租赁长安北京房山工厂 拟投16.85亿元技改生产新平台车型 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_17.png",
-                      "reason":  "产品级，权威媒体，有新角度，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "北汽新能源3.89亿元租赁长安北京房山工厂 拟投16.85亿元技改生产新平台车型 - 虎嗅网",
-                      "tags":  [
-                                   "长安"
-                               ],
-                      "category":  "新能源",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fNGFhdkZ6V25HQVFtTTJpOVhIM3BnR0gzNTNUSHVMTzI5elNod0xMNFBPOXlWNWdtVTIzQmZhZlVIbHZSd1BkVTBPLUo0X24zVDhLN3ZWd0xySDQ1Uno4?oc=5",
-                      "date":  "2026-11-27",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "IT之家 11 月 27 日消息，据新浪汽车报道，在今日的 2026 广州车展上，广汽集团昊铂埃安 BU 副总裁杨龙表示，埃安今年的产品定义有了非常大的变化， 今年 C 端（消费者端）销量占比已达 8",
-                      "image":  "images/281312d185e7.jpg",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦销量",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "不只能卖网约车，广汽杨龙称埃安今年 C 端销量占比已达 81%",
-                      "tags":  [
-                                   "销量"
-                               ],
-                      "category":  "行业",
-                      "source":  "IT之家",
-                      "gradeCategory":  "销量",
-                      "link":  "https://www.ithome.com/1/033/621.htm",
-                      "date":  "2026-11-27",
-                      "score":  3
-                  },
-                  {
                       "summary":  "中国汽车出口前三季度达820.5万辆，车企加速海外本地化生产应对政策变化 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_19.png",
+                      "image":  "images/fallback_14.png",
                       "reason":  "行业级，权威媒体，全网首发，聚焦政策",
                       "lang":  "zh",
                       "tier":  "featured",
@@ -335,71 +251,157 @@ window.AUTO_PULSE_NEWS = {
                       "score":  4
                   },
                   {
-                      "summary":  "涉17家重点车企！中汽协，重要发布 \u0026nbsp;\u0026nbsp; 上观新闻",
-                      "image":  "images/fallback_20.png",
-                      "reason":  "产品级，官方发布，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "涉17家重点车企！中汽协，重要发布 - 上观新闻",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91SjZEVWVJb3RoNm1qcnJ1ZTJnX2lCSkRsc3VWTEthTkJsaEp0ZU9GS2VVSzlmbFNfMkl6MXEyc1NtcUxaNkhObXp5LU1zYk11Rk9nMEJaSHAyQQ?oc=5",
-                      "date":  "2026-11-16",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "15-25万内纯电轿车选购攻略：四款主流车型的技术路线与适配人群 \u0026nbsp;\u0026nbsp; 太平洋汽车",
-                      "image":  "images/fallback_21.png",
-                      "reason":  "产品级，媒体报道，有新角度，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "15-25万内纯电轿车选购攻略：四款主流车型的技术路线与适配人群 - 太平洋汽车",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "技术",
-                      "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRy1FS3V0VUdDZWJpVEl4b1hKQXUwV1JzNHR5R3h5R2c0YmhJQkRTZFNwR2F5WlM0VF9jcmtSYlRfMFZrX3lLUnp1ME1yamlhbnotd2hPT1N0aWxUaWc?oc=5",
-                      "date":  "2026-11-26",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "北控集团与宁德时代签署战略合作协议 \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_22.png",
+                      "summary":  "东风风行与京东汽车签署战略合作协议 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_15.png",
                       "reason":  "企业级，权威媒体，有新数据，聚焦企业",
                       "lang":  "zh",
                       "tier":  "featured",
-                      "title":  "北控集团与宁德时代签署战略合作协议 - 盖世汽车",
+                      "title":  "东风风行与京东汽车签署战略合作协议 - 盖世汽车",
                       "tags":  [
                                    "企业"
                                ],
                       "category":  "行业",
                       "source":  "盖世/车东西/42号车库/新出行/电动邦",
                       "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16eTVRRnlQSUdPQzlOcFBySjhFSDBxendBVjRROXd4OVdORU9aYmsza1dEOFVrR19ZVkFCVlVqZlN6TmZNOFVaWm5tVWNlTE02?oc=5",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HSGNtdzJZLXU4Z1dLVTEyNEdJclhkZF85QmpoRUo2X2VxZUpKd0pjSWNJZzNzSkJWenJzWE9UOS1nNFlTRHBRTXBaRC0tQlc1?oc=5",
                       "date":  "2026-11-26",
                       "score":  4
                   },
                   {
-                      "summary":  "新车发布没减少？看来大家依然焦虑 \u0026nbsp;\u0026nbsp; 36Kr",
-                      "image":  "images/fallback_23.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
+                      "summary":  "IT之家 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，“在屏幕上的实景视图（Reality View）里点一个位置、让车开过去",
+                      "image":  "images/589d9b769a64.jpg",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "新车发布没减少？看来大家依然焦虑 - 36Kr",
+                      "title":  "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去",
                       "tags":  [
-                                   "新车"
+                                   "特斯拉",
+                                   "FSD"
+                               ],
+                      "category":  "行业",
+                      "source":  "IT之家",
+                      "gradeCategory":  "其他",
+                      "link":  "https://www.ithome.com/1/034/032.htm",
+                      "date":  "2026-11-28",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "IT之家 11 月 28 日消息，2026 第二十四届广州国际汽车展览会于 11 月 27 日至 12 月 6 日在广交会展馆举办。 据第一财经报道，蔚来创始人、董事长、CEO 李斌在广州车展期间表示",
+                      "image":  "images/fallback_17.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "李斌喊话传统豪车门店：如果希望转型，欢迎和蔚来联系",
+                      "tags":  [
+                                   "蔚来"
+                               ],
+                      "category":  "行业",
+                      "source":  "IT之家",
+                      "gradeCategory":  "其他",
+                      "link":  "https://www.ithome.com/1/033/965.htm",
+                      "date":  "2026-11-28",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "中国汽车工业协会关于发布2026年第五批10项团体标准的通知 \u0026nbsp;\u0026nbsp; 中国汽车工业协会",
+                      "image":  "images/fallback_18.png",
+                      "reason":  "行业级，官方发布，全网首发，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "review",
+                      "title":  "中国汽车工业协会关于发布2026年第五批10项团体标准的通知 - 中国汽车工业协会",
+                      "tags":  [
+                                   "政策"
                                ],
                       "category":  "新车",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "政策",
+                      "link":  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tMklNTEF5SFpMLWgzVVlfSWI0djF2U1Z5ME5wZXpwSW91emt0MG5vUW9uX1ZDZFA0NTRPejA1RlZEaW5pWUxoUUZIZ2VPb1RUWXFpX3l3TmNzWmlydWJmQ0swTmNXQQ?oc=5",
+                      "date":  "2026-11-16",
+                      "score":  5
+                  },
+                  {
+                      "summary":  "IT之家 11 月 28 日消息，据界面新闻报道，在 2026 广州车展上，岚图汽车 CEO 蒋焘表示，今年国内车市下滑明显， 业界对明年全年的预期相对保守 。 受补贴退坡影响，明年一季度或有部分需求",
+                      "image":  "images/fallback_19.png",
+                      "reason":  "行业级，媒体报道，有新角度，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "岚图汽车 CEO 蒋焘：明年车市依然严峻，战略从“以量为主”转向“量利双衡”",
+                      "tags":  [
+                                   "政策"
+                               ],
+                      "category":  "行业",
+                      "source":  "IT之家",
+                      "gradeCategory":  "政策",
+                      "link":  "https://www.ithome.com/1/033/931.htm",
+                      "date":  "2026-11-28",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "安霸与Liquid AI达成合作 旨在加速面向物理AI应用的“设备原生”智能体AI 发展 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_20.png",
+                      "reason":  "企业级，权威媒体，有新数据，聚焦企业",
+                      "lang":  "zh",
+                      "tier":  "featured",
+                      "title":  "安霸与Liquid AI达成合作 旨在加速面向物理AI应用的“设备原生”智能体AI 发展 - 盖世汽车",
+                      "tags":  [
+                                   "企业"
+                               ],
+                      "category":  "行业",
+                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
+                      "gradeCategory":  "企业",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZYzY0Z1AwQ3Z6OFFGa2NTaTJMcHhoUl9zRGkwTE9GVVJoLW1Vb3RCc1FSSnVhSURRUTJ6Ml81S3NjTDBIazBmcUpOY2pUaXZw?oc=5",
+                      "date":  "2026-11-27",
+                      "score":  4
+                  },
+                  {
+                      "summary":  "小米汽车三季度收入同比降19.9%，SU7 Ultra交付占比下滑引发高端品牌战略讨论 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_21.png",
+                      "reason":  "企业级，权威媒体，有新数据，聚焦企业",
+                      "lang":  "zh",
+                      "tier":  "featured",
+                      "title":  "小米汽车三季度收入同比降19.9%，SU7 Ultra交付占比下滑引发高端品牌战略讨论 - 虎嗅网",
+                      "tags":  [
+                                   "小米"
+                               ],
+                      "category":  "行业",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "企业",
+                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbVBuUklYNzRldERPT05sdU0xMGV6M184SURyX0o1d0Jhby1RZDBMUXRITzFLazhqQzlFak81dVlnODRJWU03NHdGb202V2Z5b21Sdw?oc=5",
+                      "date":  "2026-11-25",
+                      "score":  4
+                  },
+                  {
+                      "summary":  "易车携手荣耀YOYO深化合作 汽车AI体验持续迭代 \u0026nbsp;\u0026nbsp; 央广网",
+                      "image":  "images/fallback_22.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦企业",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "易车携手荣耀YOYO深化合作 汽车AI体验持续迭代 - 央广网",
+                      "tags":  [
+                                   "企业"
+                               ],
+                      "category":  "行业",
+                      "source":  "懂车帝/太平洋汽车/易车",
+                      "gradeCategory":  "企业",
+                      "link":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ic0ZveS00VHJSU0VQV3pjcXVjbXdpQkYtU0Q5QnJJcGpUdlE5bFduVFVOYlUzQmtnaGM0VW5hU1hIMExxQUQzWkRMS1hRMlZNVUp1N3RBZ1hFbjFkWHQ2d3RtNzFQV3pJX3BrNi1R?oc=5",
+                      "date":  "2026-11-17",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "北汽新能源3.89亿元租赁长安北京房山工厂 拟投16.85亿元技改生产新平台车型 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_23.png",
+                      "reason":  "产品级，权威媒体，有新角度，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "北汽新能源3.89亿元租赁长安北京房山工厂 拟投16.85亿元技改生产新平台车型 - 虎嗅网",
+                      "tags":  [
+                                   "长安"
+                               ],
+                      "category":  "新能源",
                       "source":  "虎嗅/36氪/财新",
                       "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Jb3FTV1RmYUFLUng5cjBvZEF5NHBWSEpzQlFWdlJEamprWlpxTVhvZDlXb2NZSVk2Ymg3d0pSVllIUVFLX2EyT3JNay03QQ?oc=5",
-                      "date":  "2026-11-23",
+                      "link":  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fNGFhdkZ6V25HQVFtTTJpOVhIM3BnR0gzNTNUSHVMTzI5elNod0xMNFBPOXlWNWdtVTIzQmZhZlVIbHZSd1BkVTBPLUo0X24zVDhLN3ZWd0xySDQ1Uno4?oc=5",
+                      "date":  "2026-11-27",
                       "score":  3
                   },
                   {
@@ -471,21 +473,21 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "What’s known, and unknown, about potential tariff relief for automakers investing in U.S. \u0026nbsp;\u0026nbs",
+                      "summary":  "Canada’s EV market poised to stay on rebound despite lower rebates, as China brands prep launches \u0026n",
                       "image":  "images/fallback_28.png",
-                      "reason":  "行业级，权威媒体，有新数据，聚焦政策",
+                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
                       "lang":  "en",
-                      "tier":  "featured",
-                      "title":  "What’s known, and unknown, about potential tariff relief for automakers investing in U.S. - Automotive News",
+                      "tier":  "library",
+                      "title":  "Canada’s EV market poised to stay on rebound despite lower rebates, as China brands prep launches - Automotive News",
                       "tags":  [
-                                   "政策"
+                                   "新车"
                                ],
-                      "category":  "行业",
+                      "category":  "新车",
                       "source":  "Reuters/Bloomberg/Automotive News",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3VacjVmSUp0OVN3bGlSSXltZzRSbmpfU3c4MlpBU1poT1VKVzRIYzVKTE5DLVV2cGFuYUFBOGw1ZTI4YmdYWWZQM20tNnFlb2dicVF4RWZlUjVtbDhnanVYTm4tdjdiUGZXU2g0dUwyMzlhRTBhMExZSWtPcWtLUFBNR19mdw?oc=5",
-                      "date":  "2026-11-24",
-                      "score":  4
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHeUlzYU10RlIxRFZTam8ycktkSjNCSnFMTXNGLWRsbmRpSVJaY0VlaTIwZXVSUjVGNWRBTERGQXlXLUFBRkZmQTRGRFhNdUdXWGdXcDg0aXVXaXJqZFBOSFIwLXl0MXg0UTJyS3R3VHgzdDZUWkU2TkU4dw?oc=5",
+                      "date":  "2026-11-27",
+                      "score":  3
                   },
                   {
                       "summary":  "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public streets in the San Franci",
@@ -539,54 +541,54 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "BYD’s Yangwang Altior made its live debut at the Guangzhou Auto Show 2026 in China, as this car aims",
+                      "summary":  "VW is back. The post VW China CEO: We expect to deliver a record-breaking 32,000 electric cars in No",
                       "image":  "images/fallback_32.png",
-                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
+                      "reason":  "企业级，媒体报道，有新数据，聚焦其他",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "BYD’s Yangwang Altior makes live debut in China as Rolls-Royce replacement",
+                      "title":  "VW China CEO: We expect to deliver a record-breaking 32,000 electric cars in November, reach top 10 NEV brands by 2027",
                       "tags":  [
-                                   "BYD"
+                                   "其他"
                                ],
-                      "category":  "新车",
+                      "category":  "新能源",
                       "source":  "CarNewsChina",
-                      "gradeCategory":  "新车",
-                      "link":  "https://carnewschina.com/2026/11/27/byds-yangwang-altior-makes-live-debut-in-china-as-rolls-royce-replacement/",
+                      "gradeCategory":  "其他",
+                      "link":  "https://carnewschina.com/2026/11/27/vw-china-ceo-we-expect-to-deliver-a-record-breaking-32000-electric-cars-in-november-reach-top-10-nev-brands-by-2027/",
                       "date":  "2026-11-27",
                       "score":  3
                   },
                   {
-                      "summary":  "China\u0026#39;s MIIT filings reveal the production Nissan Terrano, a ladder-frame SUV with gasoline, die",
-                      "image":  "images/eee1e6189dda.jpg",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "summary":  "Compared to the sky-high prices of new cars these days, it\u0026#39;s definitely worth replacing your Tel",
+                      "image":  "images/2f67d739f0f0.jpg",
+                      "reason":  "产品级，媒体报道，有新角度，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "New Nissan Terrano Is A Rugged Land Cruiser Rival America Won\u0027t Get",
+                      "title":  "Replacing The Battery In A 10-Year Old Tesla Isn\u0027t Cheap, But It\u0027s Cheaper Than A New Car",
                       "tags":  [
-                                   "新车"
+                                   "Tesla"
                                ],
-                      "category":  "新车",
+                      "category":  "新能源",
                       "source":  "Carscoops",
                       "gradeCategory":  "新车",
-                      "link":  "https://www.carscoops.com/2329009/nissan-terrano-miit/",
-                      "date":  "2026-11-26",
+                      "link":  "https://www.carscoops.com/2325322/cost-replace-battery-10-year-old-tesla/",
+                      "date":  "2026-11-28",
                       "score":  3
                   },
                   {
-                      "summary":  "Leapmotor will provide engineering and development services for the SUV for a total consideration of",
-                      "image":  "images/1c219aee9bf5.jpg",
+                      "summary":  "The special edition starts at 638,000 yuan ($95,040) including the battery pack, 10,000 yuan higher ",
+                      "image":  "images/5ecaf4b20f41.jpg",
                       "reason":  "产品级，媒体报道，有新数据，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Leapmotor, Opel sign deal to develop new C-segment SUV for 2028 launch",
+                      "title":  "Nio launches ES9 special edition to mark brand\u0027s 10th anniversary",
                       "tags":  [
-                                   "新车"
+                                   "NIO"
                                ],
                       "category":  "新车",
                       "source":  "CnEVPost",
                       "gradeCategory":  "新车",
-                      "link":  "https://cnevpost.com/2026/11/20/leapmotor-opel-deal-develop-suv-2028-launch/",
-                      "date":  "2026-11-20",
+                      "link":  "https://cnevpost.com/2026/11/21/nio-launches-es9-special-edition/",
+                      "date":  "2026-11-21",
                       "score":  3
                   },
                   {
@@ -624,20 +626,20 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "The special edition starts at 638,000 yuan ($95,040) including the battery pack, 10,000 yuan higher ",
-                      "image":  "images/5ecaf4b20f41.jpg",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "summary":  "The vehicle is the first model in Firefly\u0027s design-driven Halo series, making its European debut in ",
+                      "image":  "images/5622d2881ff1.jpg",
+                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Nio launches ES9 special edition to mark brand\u0027s 10th anniversary",
+                      "title":  "Nio Firefly debuts Haven special edition in Oslo, plans spring 2027 launch in Europe",
                       "tags":  [
                                    "NIO"
                                ],
                       "category":  "新车",
                       "source":  "CnEVPost",
                       "gradeCategory":  "新车",
-                      "link":  "https://cnevpost.com/2026/11/21/nio-launches-es9-special-edition/",
-                      "date":  "2026-11-21",
+                      "link":  "https://cnevpost.com/2026/11/22/nio-firefly-debuts-haven-edition-oslo-spring-2027-launch-europe/",
+                      "date":  "2026-11-22",
                       "score":  3
                   },
                   {
@@ -675,53 +677,53 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "Waymo Says Recall Prompted by 11 New Incidents of Robotaxis Entering Closed Freeway Lanes \u0026nbsp;\u0026nbs",
+                      "summary":  "Suzuki unveils lightweight electric Ignis as Renault Twingo rival \u0026nbsp;\u0026nbsp; Automotive News",
                       "image":  "images/fallback_40.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦召回",
+                      "reason":  "产品级，权威媒体，全网首发，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Waymo Says Recall Prompted by 11 New Incidents of Robotaxis Entering Closed Freeway Lanes - GV Wire",
+                      "title":  "Suzuki unveils lightweight electric Ignis as Renault Twingo rival - Automotive News",
                       "tags":  [
-                                   "Robotaxi"
+                                   "新车"
                                ],
-                      "category":  "行业",
+                      "category":  "新车",
                       "source":  "Reuters/Bloomberg/Automotive News",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3liY0ZzejhnRjVsM1pnYjFncVhVQmVtTlByTUJrdXN6VkFmaDVMRVF5S0xfMkNzek0yRW9NeUNWTVlRaEhxV1VYTkFNRVVMa25HUnk2TFZDR3VxRjlWN2FYMUtYTWpfYWlwaVN6bkY4WlU4ZFZTVzZwUlprYWx4bzdXekFvRUtUS2JFMFQyMUVoTU1QM2N5Umg2V1pxUGtrRlkyTGFLaUZlZmxpX3ZVQVVDVG5TZFVwODBQWQ?oc=5",
-                      "date":  "2026-11-24",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aTHF3LVEzbEpGY3J5bkNKS296eGZuZjRRMDlaeFVsd2txQ1dFeDAyQk1QTzlvcG9iVnpDeWlveFU0V3FiTmlRZTlqVlNuT3h0ZXVuMl9fcHdiZEFSaW1pb2EyWW1JNENweHR2MkN5WDQyUjdHNFkwTg?oc=5",
+                      "date":  "2026-11-26",
                       "score":  3
                   },
                   {
-                      "summary":  "The Stelato V8 starts at 319,800 yuan ($47,640), with the BEV variant offering up to 830 km (516 mil",
-                      "image":  "images/b0a719308e31.jpg",
+                      "summary":  "Leapmotor will provide engineering and development services for the SUV for a total consideration of",
+                      "image":  "images/1c219aee9bf5.jpg",
                       "reason":  "产品级，媒体报道，有新数据，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Stelato launches V8 as Huawei-backed brand enters premium MPV market",
+                      "title":  "Leapmotor, Opel sign deal to develop new C-segment SUV for 2028 launch",
                       "tags":  [
                                    "新车"
                                ],
                       "category":  "新车",
                       "source":  "CnEVPost",
                       "gradeCategory":  "新车",
-                      "link":  "https://cnevpost.com/2026/11/20/stelato-launches-v8-mpv/",
+                      "link":  "https://cnevpost.com/2026/11/20/leapmotor-opel-deal-develop-suv-2028-launch/",
                       "date":  "2026-11-20",
                       "score":  3
                   },
                   {
-                      "summary":  "Epicland X9 pure electric SUV launches at Guangzhou Auto Show, starting at 41,800 USD. The post Dong",
+                      "summary":  "BYD’s Yangwang Altior made its live debut at the Guangzhou Auto Show 2026 in China, as this car aims",
                       "image":  "images/fallback_42.png",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Dongfeng’s Epicland X9 BEV version launched in China: 102 kWh LFP battery, starting at 41,800 USD",
+                      "title":  "BYD’s Yangwang Altior makes live debut in China as Rolls-Royce replacement",
                       "tags":  [
-                                   "新车"
+                                   "BYD"
                                ],
                       "category":  "新车",
                       "source":  "CarNewsChina",
                       "gradeCategory":  "新车",
-                      "link":  "https://carnewschina.com/2026/11/27/dongfengs-epicland-x9-bev-version-launched-in-china-102-kwh-lfp-battery-starting-at-41800-usd/",
+                      "link":  "https://carnewschina.com/2026/11/27/byds-yangwang-altior-makes-live-debut-in-china-as-rolls-royce-replacement/",
                       "date":  "2026-11-27",
                       "score":  3
                   },
@@ -760,20 +762,20 @@ window.AUTO_PULSE_NEWS = {
                       "score":  3
                   },
                   {
-                      "summary":  "The goliath automaker is said to be working with an outside executive search firm to prepare for the",
+                      "summary":  "The recall population includes some Acura RDX, ILX, Honda CR-V, Civic, and Accord vehicles supplied ",
                       "image":  "images/fallback_45.png",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦召回",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "General Motors Is Reportedly Preparing to Replace CEO Mary Barra",
+                      "title":  "Honda Issues Yet Another Recall for 810,592 Cars Equipped with Takata Airbags",
                       "tags":  [
-                                   "其他"
+                                   "召回"
                                ],
                       "category":  "行业",
                       "source":  "Car and Driver",
-                      "gradeCategory":  "其他",
-                      "link":  "https://www.caranddriver.com/news/a74464769/general-motors-preparing-to-replace-ceo-mary-barra/",
-                      "date":  "2026-11-18",
+                      "gradeCategory":  "召回",
+                      "link":  "https://www.caranddriver.com/news/a74507977/honda-crv-civic-accord-acura-rdx-ilx-takata-airbag-recall/",
+                      "date":  "2026-11-23",
                       "score":  3
                   }
               ]
