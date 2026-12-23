@@ -1,167 +1,48 @@
 {
-    "updated":  "2026-12-22T00:00:40.2481420Z",
+    "updated":  "2026-12-23T00:47:07.1967137Z",
     "count":  45,
     "foreign_count":  22,
-    "featured_count":  4,
+    "featured_count":  5,
     "review_count":  0,
-    "dropped":  806,
+    "dropped":  483,
     "items":  [
                   {
-                      "summary":  "东风日产NX7上市20天， 5000台现车2 小时售空 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "summary":  "欧盟与印度正式签署自贸协定， 汽车关税双向下调 \u0026nbsp;\u0026nbsp; 盖世汽车",
                       "image":  "images/fallback_1.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "东风日产NX7上市20天， 5000台现车2 小时售空 - 盖世汽车",
-                      "tags":  [
-                                   "上市"
-                               ],
-                      "category":  "新车",
-                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Mc0JuXzlCNjlqVWFFMi0zMXBRV1VSMG1tSUUwcm5odm81cU8xNjlUQUtzT3J5U0ptNjAtVkJOSFJHNUFKeFhnM3lQMVl6dTMz?oc=5",
-                      "date":  "2026-12-17",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "猫头鹰车志日报：市场承压结构分化 尊界召回补偿出炉 \u0026nbsp;\u0026nbsp; 汽车之家",
-                      "image":  "images/fallback_2.png",
-                      "reason":  "企业级，官方发布，有新角度，聚焦召回",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "猫头鹰车志日报：市场承压结构分化 尊界召回补偿出炉 - 汽车之家",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1taE43T2Jic1M1eVBzblRPVXktbmhwTGNQcEp2dXFKaDNmYmhaZ0oyV3BiaGF3aTJvaHVQOENKdWk5a0pGRUFtSFlaM2VtNC0zNzJSWFRHaXQ1Ylk?oc=5",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "【图】介于钛3和钛7之间/2027年上半年发布 方程豹钛6最新谍照曝光 \u0026nbsp;\u0026nbsp; 汽车之家",
-                      "image":  "images/fallback_3.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "【图】介于钛3和钛7之间/2027年上半年发布 方程豹钛6最新谍照曝光 - 汽车之家",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "第一财经/界面/汽车之家/易车",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mZkkyNzFsSFIzVFFFdmFYYk45Tm84SHRJSXluZmdWcXUyQWtTQVFVYTlDclE5eV9MWkt5dzJydTRNenlOVlNRaktxUGhFRUdER3VEcHZBd2hOUk9CSTlHS1BB?oc=5",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "三部门通报尊界V800制动踏板断裂属设计验证不足，江淮汽车召回25321辆 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_4.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦召回",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "三部门通报尊界V800制动踏板断裂属设计验证不足，江淮汽车召回25321辆 - 虎嗅网",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11OV9SaVlOMnUzZ2hQdGI4akFwUE1hSlpxUHRxM21GMzM3eVdMcXNJTmVIdWotX2pxX2xyY3hKVUFmODc0alI3Vm41VDhGWTlpRTFoNw?oc=5",
-                      "date":  "2026-12-19",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "尊界 Maextro V800 刹车踏板调查结果出炉：支架强度设计有问题，江淮召回 25,321 辆尊界汽车 \u0026nbsp;\u0026nbsp; automachi.com",
-                      "image":  "images/fallback_5.png",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦召回",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "尊界 Maextro V800 刹车踏板调查结果出炉：支架强度设计有问题，江淮召回 25,321 辆尊界汽车 - automachi.com",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWDRiekUtekVPY2dKaDhjQlpKeUs1Sm9vNlhYejROYUh2Q3NmOWdKV3RNb0l2UnNaZ2ZoQlBRRkdCRUszV184b1Nmd0dMbkJVMF9OWm11UThiZkdRaTEwV0UwTS0zYW9nNW1YUTg5SFFLNzk1VFdvZTVBUm1JT2Q4Z0R5U2gzT2NKYS1WNm9kZw?oc=5",
-                      "date":  "2026-12-19",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效 \u0026nbsp;\u0026nbsp; 36Kr",
-                      "image":  "images/fallback_6.png",
                       "reason":  "行业级，权威媒体，有新数据，聚焦政策",
                       "lang":  "zh",
                       "tier":  "featured",
-                      "title":  "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效 - 36Kr",
+                      "title":  "欧盟与印度正式签署自贸协定， 汽车关税双向下调 - 盖世汽车",
                       "tags":  [
                                    "政策"
-                               ],
-                      "category":  "新能源",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9td1FJMlVqVmlQeFNMVlpsSjF3cEhpTUtUaC1rOXBqX0dZZVZTeGQwQmVyMko1dC0teW1yUG96NWh4aS1uU3ZNU3k5YXB4NjQzemc3YzBCMWV3ZzNOTnc?oc=5",
-                      "date":  "2026-12-16",
-                      "score":  4
-                  },
-                  {
-                      "summary":  "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见 \u0026nbsp;\u0026nbsp; 网通社汽车",
-                      "image":  "images/fallback_7.png",
-                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准意见 - 网通社汽车",
-                      "tags":  [
-                                   "政策"
-                               ],
-                      "category":  "新能源",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Q2E2d0xYZG9oYkt0UEtNS01nSVZEMW9YSGF6Rm9tYjZMcWxOb2d3Ty03QlNMX0NkQnBXNF9yclpKeFpBVml0MHg1NENPYUUtYXJPMjAzdkhmbDQ?oc=5",
-                      "date":  "2026-12-08",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "IT之家 12 月 21 日消息，据研究机构 Dataforce 发布的数据，11 月中国品牌汽车在欧洲的注册量同比增长逾一倍，达到 160,311 辆 ，市场份额接近 14% ，略低于 9 月创下的",
-                      "image":  "images/bebd6202cac1.jpg",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "11 月中国品牌汽车欧洲注册量超 16 万辆：同比增逾一倍，份额接近 14%",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "IT之家",
-                      "gradeCategory":  "新车",
-                      "link":  "https://www.ithome.com/1/045/370.htm",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "瑞萨再出手！22.5亿美元收购美国PLM软件商Aras \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_9.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦企业",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "瑞萨再出手！22.5亿美元收购美国PLM软件商Aras - 盖世汽车",
-                      "tags":  [
-                                   "企业"
                                ],
                       "category":  "行业",
                       "source":  "盖世/车东西/42号车库/新出行/电动邦",
-                      "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5peFVhbG5BOG9XOVlybkJtVXk4S2hRRVFoRTR6dXd4REx1dG14Mmk4MGZ2VDBEQ1FmRzEwaUZtQ3BwbGNFVEdkQ2xiV01McFhQ?oc=5",
+                      "gradeCategory":  "政策",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQalVJYnduQXlqRm9vZnhfMk9PNGR6MGVoWmwwbDZYeG85MURPbVNIWWEwemZYVHlvVVBTSlZienM1VVcyVUZCUjJZckx3MU9Y?oc=5",
                       "date":  "2026-12-18",
-                      "score":  3
+                      "score":  4
+                  },
+                  {
+                      "summary":  "中汽协：1-11月汽车销量排名前十位的企业(集团)共销售2488.5万辆 提供者 智通财经 \u0026nbsp;\u0026nbsp; 英为财情 Investing.com",
+                      "image":  "images/fallback_2.png",
+                      "reason":  "企业级，官方发布，有新数据，聚焦销量",
+                      "lang":  "zh",
+                      "tier":  "featured",
+                      "title":  "中汽协：1-11月汽车销量排名前十位的企业(集团)共销售2488.5万辆 提供者 智通财经 - 英为财情 Investing.com",
+                      "tags":  [
+                                   "销量"
+                               ],
+                      "category":  "行业",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "销量",
+                      "link":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yTEJfX0lNRWdzUXpoU1FiX3pPbC1yMF9PQjVKTlYtU1FBY09RVjRyaHlhWXFGVjk5eTFFUTE2WGlDZUtOTG5SV1ZRZzBsWm5jMWZtdEVORDZMYWZZWWhpSzVTV2lEMVlhbkJLY1ZFcDY?oc=5",
+                      "date":  "2026-12-21",
+                      "score":  4
                   },
                   {
                       "summary":  "懂车帝汽车AIGC创作平台Carcut上线，助力创作者、经销商、品牌视频创作_行业动态 \u0026nbsp;\u0026nbsp; 投资界",
-                      "image":  "images/fallback_10.png",
+                      "image":  "images/fallback_3.png",
                       "reason":  "企业级，媒体报道，有新角度，聚焦技术",
                       "lang":  "zh",
                       "tier":  "library",
@@ -177,93 +58,25 @@
                       "score":  3
                   },
                   {
-                      "summary":  "2027年新车以改款为主，蔚来ES6与极氪009插混版领衔 \u0026nbsp;\u0026nbsp; 汽车之家",
-                      "image":  "images/fallback_11.png",
-                      "reason":  "产品级，权威媒体，有新角度，聚焦其他",
+                      "summary":  "IT之家 12 月 23 日消息，通用汽车把与上汽、五菱在中国合资生产的平价 SUV 换标后推向海外部分市场，最新一款便是 在中东亮相的雪佛兰科帕奇 XL ，新车由上汽通用五菱旗下的五菱星光 560 ",
+                      "image":  "images/51cf0dea9330png",
+                      "reason":  "企业级，媒体报道，有新数据，聚焦新车",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "2027年新车以改款为主，蔚来ES6与极氪009插混版领衔 - 汽车之家",
-                      "tags":  [
-                                   "蔚来"
-                               ],
-                      "category":  "新车",
-                      "source":  "第一财经/界面/汽车之家/易车",
-                      "gradeCategory":  "其他",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5la1E1ZzBtdEQ4a3JiM2dkVTJYaU1oVTAycmdOaTBtbEd0dmdtX3hpOVdsY203UnR1RlZEUURhcUFzOW1reXk4LVIzQ1lKZWZjOUhSaDFqd19KY28?oc=5",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "华境未来三年将重点布局SUV市场 8系SUV明年二季度发布 \u0026nbsp;\u0026nbsp; 凤凰网汽车",
-                      "image":  "images/fallback_12.png",
-                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "华境未来三年将重点布局SUV市场 8系SUV明年二季度发布 - 凤凰网汽车",
+                      "title":  "五菱星光 560 换标出口，变身雪佛兰科帕奇 XL 登陆中东市场",
                       "tags":  [
                                    "新车"
                                ],
                       "category":  "新车",
-                      "source":  "第一财经/界面/汽车之家/易车",
+                      "source":  "IT之家",
                       "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lWHBOOFExV29UWEM2eUNoZ0pVRGh4ZktJanpKU3FNaG9ZWmU2RC1NMFNrRDJxeXhJQ2VCM1pDWnN6UzhuT0ozWkhZbHI?oc=5",
-                      "date":  "2026-12-20",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "印度最大零部件制造商Motherson斥资约5.3 亿美元收购两家企业 \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_13.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦企业",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "印度最大零部件制造商Motherson斥资约5.3 亿美元收购两家企业 - 盖世汽车",
-                      "tags":  [
-                                   "企业"
-                               ],
-                      "category":  "行业",
-                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
-                      "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91cWFsQ2VIbzFaTWVrazJXZl92TVYtMTllVEZ6bVNFTjExd1puaE5BSHh1bUlGUG5UQ2luaU5mR2tTM2JWbTBJa0xVQV9IdHJa?oc=5",
-                      "date":  "2026-12-18",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "三部门联合调查确认尊界V800制动踏板支架强度设计问题，涉及25321辆车召回 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_14.png",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦召回",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "三部门联合调查确认尊界V800制动踏板支架强度设计问题，涉及25321辆车召回 - 虎嗅网",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "懂车帝/太平洋汽车/易车",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iMWZ1ZUR0NzBkVnV0Y2sxcWEzM2hQSXE1OG9wYTJtemFDM2RGdS1OUnI5SzJ4YkhVR3RvTnVSbk1RaGx5RXE4TEhZQmc3UXpzMHpTYw?oc=5",
-                      "date":  "2026-12-19",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准的意见 \u0026nbsp;\u0026nbsp; 新京报",
-                      "image":  "images/fallback_15.png",
-                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "工信部公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准的意见 - 新京报",
-                      "tags":  [
-                                   "政策"
-                               ],
-                      "category":  "新能源",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sbnJxY1FtR1pzOGZJdTFMa2l1c0ZOSEltSk45Qmp5RmxoQ3VIWm12Um43Sk5ua21mVzNwSm9lR1lDVnoxb3N6aUY4WC1TRkxuckJoLXlXeG81YWdtV1pSUF9B?oc=5",
-                      "date":  "2026-12-08",
+                      "link":  "https://www.ithome.com/1/046/028.htm",
+                      "date":  "2026-12-23",
                       "score":  3
                   },
                   {
                       "summary":  "石油危机推动电动汽车转型，各国在进口、隔离与融合策略间权衡产业政策 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_16.png",
+                      "image":  "images/fallback_5.png",
                       "reason":  "行业级，权威媒体，全网首发，聚焦政策",
                       "lang":  "zh",
                       "tier":  "featured",
@@ -279,8 +92,25 @@
                       "score":  4
                   },
                   {
+                      "summary":  "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安",
+                      "image":  "images/fallback_6.png",
+                      "reason":  "行业级，媒体报道，有新角度，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
+                      "tags":  [
+                                   "电池"
+                               ],
+                      "category":  "新能源",
+                      "source":  "IT之家",
+                      "gradeCategory":  "政策",
+                      "link":  "https://www.ithome.com/1/045/992.htm",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
                       "summary":  "埃尚汽车首款MPV车型埃尚M6完成工信部申报 \u0026nbsp;\u0026nbsp; 网通社汽车",
-                      "image":  "images/fallback_17.png",
+                      "image":  "images/fallback_7.png",
                       "reason":  "产品级，官方发布，有新角度，聚焦政策",
                       "lang":  "zh",
                       "tier":  "library",
@@ -296,76 +126,59 @@
                       "score":  3
                   },
                   {
-                      "summary":  "东风奕派与火山引擎达成战略合作 \u0026nbsp;\u0026nbsp; 盖世汽车",
-                      "image":  "images/fallback_18.png",
-                      "reason":  "企业级，权威媒体，有新数据，聚焦企业",
+                      "summary":  "IT之家 12 月 23 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 23 日）在 X 平台发布推文，回顾了旗下特斯拉和 SpaceX 两家公司的发展成果。 马斯克在回应美国",
+                      "image":  "images/b5973cf6bc01png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
                       "lang":  "zh",
-                      "tier":  "featured",
-                      "title":  "东风奕派与火山引擎达成战略合作 - 盖世汽车",
+                      "tier":  "library",
+                      "title":  "马斯克晒成绩单：特斯拉年产 200 万辆汽车，SpaceX 包揽全球约 90% 入轨载荷",
                       "tags":  [
-                                   "企业"
+                                   "特斯拉"
+                               ],
+                      "category":  "新车",
+                      "source":  "IT之家",
+                      "gradeCategory":  "新车",
+                      "link":  "https://www.ithome.com/1/046/008.htm",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "吉利接手沃尔沃成都工厂， 比利时工厂转为三方合资运营 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_9.png",
+                      "reason":  "企业级，权威媒体，有新角度，聚焦企业",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "吉利接手沃尔沃成都工厂， 比利时工厂转为三方合资运营 - 盖世汽车",
+                      "tags":  [
+                                   "吉利"
                                ],
                       "category":  "行业",
                       "source":  "盖世/车东西/42号车库/新出行/电动邦",
                       "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wZG54c1ptVF9qWXo4VnhzXzc0RXN4dGJ2V1FfelBkS0t5N2RQRWwzb1dwUU9lbl9MTzRIMEs4ZU5UUm9JWDJvWUJfLVN3THpi?oc=5",
-                      "date":  "2026-12-17",
-                      "score":  4
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aRTJLT19ldW1tTV9vcG9xb3hjV2o2bnNMcEs2dmFFc0ZEU2dpQmJzazdwWmdmTnRjb2MzLXk3VFRXLVE5Y2xLdnBMSmhfejA4?oc=5",
+                      "date":  "2026-12-18",
+                      "score":  3
                   },
                   {
-                      "summary":  "工信部印发汽车新技术新工艺新材料准入管理试行规则 2027年1月1日实施 \u0026nbsp;\u0026nbsp; 网通社汽车",
-                      "image":  "images/fallback_19.png",
-                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
+                      "summary":  "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效 \u0026nbsp;\u0026nbsp; 36Kr",
+                      "image":  "images/fallback_10.png",
+                      "reason":  "行业级，权威媒体，有新数据，聚焦政策",
                       "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "工信部印发汽车新技术新工艺新材料准入管理试行规则 2027年1月1日实施 - 网通社汽车",
+                      "tier":  "featured",
+                      "title":  "欧盟与英国接近达成钢铁关税协议，有望避免电动汽车关税生效 - 36Kr",
                       "tags":  [
                                    "政策"
                                ],
-                      "category":  "技术",
-                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "category":  "新能源",
+                      "source":  "虎嗅/36氪/财新",
                       "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GYnF2Vmk4ZnlfVDJ0WmFxdjI0QmFDb281OG9NZTJYVUEzeUxHWkdmOUNVRHU4eUxkUkYzTGhDRmV3UUlpaFhBZ0lKbGU2RDZYbGZZTzVKRkd5MGc?oc=5",
-                      "date":  "2026-12-08",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "现代计划2030年前在印度推出26款新车 投资155亿美元 \u0026nbsp;\u0026nbsp; 汽车之家",
-                      "image":  "images/fallback_20.png",
-                      "reason":  "企业级，权威媒体，有新数据，聚焦其他",
-                      "lang":  "zh",
-                      "tier":  "featured",
-                      "title":  "现代计划2030年前在印度推出26款新车 投资155亿美元 - 汽车之家",
-                      "tags":  [
-                                   "其他"
-                               ],
-                      "category":  "新车",
-                      "source":  "第一财经/界面/汽车之家/易车",
-                      "gradeCategory":  "其他",
-                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FSE8tMGNYMlZkeGJ1S0xrVGM0cmFpN1hKQXpsVkJudWlwSVJVUnlRNnl0NlZZMGZxUm01d2kxWHJ3cFF0QnJGa1Y0bU9aRXpNLWpTX2ZqT3IyZzg?oc=5",
-                      "date":  "2026-12-21",
+                      "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9td1FJMlVqVmlQeFNMVlpsSjF3cEhpTUtUaC1rOXBqX0dZZVZTeGQwQmVyMko1dC0teW1yUG96NWh4aS1uU3ZNU3k5YXB4NjQzemc3YzBCMWV3ZzNOTnc?oc=5",
+                      "date":  "2026-12-16",
                       "score":  4
                   },
                   {
-                      "summary":  "江淮汽车就尊界制动踏板支架断裂公开道歉并召回25321辆汽车 \u0026nbsp;\u0026nbsp; 虎嗅网",
-                      "image":  "images/fallback_21.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦召回",
-                      "lang":  "zh",
-                      "tier":  "library",
-                      "title":  "江淮汽车就尊界制动踏板支架断裂公开道歉并召回25321辆汽车 - 虎嗅网",
-                      "tags":  [
-                                   "召回"
-                               ],
-                      "category":  "行业",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "召回",
-                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLc1JuRld4OHd0bVJqMGpGczQ2TzF5YUdWYVRPcDZ1RkZod0tKblJmMkVmTUJCQmQ0dnI4VjRmVVJYQ1ZNcVhJa2dFVHg1X25MaDJDSg?oc=5",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
                       "summary":  "尊界汽车发布召回补偿方案；懂车帝尊界V800测试人发声；追觅确认退出CES 2027；顺丰同城回应王自如丢件丨邦早报 \u0026nbsp;\u0026nbsp; Sohu",
-                      "image":  "images/fallback_22.png",
+                      "image":  "images/fallback_11.png",
                       "reason":  "企业级，媒体报道，有新数据，聚焦召回",
                       "lang":  "zh",
                       "tier":  "library",
@@ -381,54 +194,209 @@
                       "score":  3
                   },
                   {
-                      "summary":  "36氪出海·中东｜中卡经贸合作对话在多哈举行，着重强调汽车、科技、物流、金融等行业机遇 \u0026nbsp;\u0026nbsp; 36氪",
-                      "image":  "images/fallback_23.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦企业",
+                      "summary":  "尊界召回25321辆，懂车帝沉冤昭雪 \u0026nbsp;\u0026nbsp; 新浪网",
+                      "image":  "images/fallback_12.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦召回",
                       "lang":  "zh",
                       "tier":  "library",
-                      "title":  "36氪出海·中东｜中卡经贸合作对话在多哈举行，着重强调汽车、科技、物流、金融等行业机遇 - 36氪",
+                      "title":  "尊界召回25321辆，懂车帝沉冤昭雪 - 新浪网",
                       "tags":  [
-                                   "企业"
+                                   "召回"
                                ],
                       "category":  "行业",
-                      "source":  "虎嗅/36氪/财新",
-                      "gradeCategory":  "企业",
-                      "link":  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qX2JCVm1fV2NGLUVzNG5lUWpkZ2l6djZIaXdNMDMteXJYSzBjTjR4WWtwaFZOQWVZUmFPM2VvbWtpTWZPcHh1b2JCUzZYdw?oc=5",
-                      "date":  "2026-12-11",
+                      "source":  "懂车帝/太平洋汽车/易车",
+                      "gradeCategory":  "召回",
+                      "link":  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hVl9vY0QzYjE0eHYwbllEdFFtcDB1ZWlYY1Y1M1kxT3dyYkNhZ2IxLXlReDFWdEpWX2Q5WWdVX3FIc2d3QUxUX3llYW5ibWRUcU0yazFVWUY2YjIyc2E5cGZNci1DU05Xam5qM1ZWTFV2Q0k?oc=5",
+                      "date":  "2026-12-22",
                       "score":  3
                   },
                   {
-                      "summary":  "We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then config",
-                      "image":  "images/fallback_24.png",
-                      "reason":  "产品级，媒体报道，有新角度，聚焦新车",
-                      "lang":  "en",
+                      "summary":  "地平线发布征程7P：典型模型性能提升5倍，计划2027 年推向市场 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_13.png",
+                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
+                      "lang":  "zh",
                       "tier":  "library",
-                      "title":  "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
+                      "title":  "地平线发布征程7P：典型模型性能提升5倍，计划2027 年推向市场 - 盖世汽车",
                       "tags":  [
                                    "新车"
                                ],
-                      "category":  "新能源",
-                      "source":  "Car and Driver",
+                      "category":  "新车",
+                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
                       "gradeCategory":  "新车",
-                      "link":  "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03cGtlWGxtdlZvWGZ2LUQwMzJ6Mk9VQXpCUEpGaWlSWnRoNXZXX01qZjV0WFI4QUxfaURrSkFxbFZXMUt3a1JzNWt4WmdndWFw?oc=5",
+                      "date":  "2026-12-18",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "江淮汽车就尊界制动踏板支架断裂公开道歉并召回25321辆汽车 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_14.png",
+                      "reason":  "企业级，权威媒体，有新角度，聚焦召回",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "江淮汽车就尊界制动踏板支架断裂公开道歉并召回25321辆汽车 - 虎嗅网",
+                      "tags":  [
+                                   "召回"
+                               ],
+                      "category":  "行业",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "召回",
+                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLc1JuRld4OHd0bVJqMGpGczQ2TzF5YUdWYVRPcDZ1RkZod0tKblJmMkVmTUJCQmQ0dnI4VjRmVVJYQ1ZNcVhJa2dFVHg1X25MaDJDSg?oc=5",
+                      "date":  "2026-12-21",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "文远知行右舵Robotaxi量产下线，2027年计划部署200至300 台 \u0026nbsp;\u0026nbsp; 盖世汽车",
+                      "image":  "images/fallback_15.png",
+                      "reason":  "行业级，权威媒体，有新数据，聚焦其他",
+                      "lang":  "zh",
+                      "tier":  "featured",
+                      "title":  "文远知行右舵Robotaxi量产下线，2027年计划部署200至300 台 - 盖世汽车",
+                      "tags":  [
+                                   "Robotaxi"
+                               ],
+                      "category":  "行业",
+                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
+                      "gradeCategory":  "其他",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxQ0ptU3J3REFEbmM3b09ZbV82eUtwZGdTTWEya0pFdnd4LUFObFdXeTN6YjNZT3dLbC0yU0pzN2VjWEFNRndNMThTT204Xzlq?oc=5",
+                      "date":  "2026-12-18",
+                      "score":  4
+                  },
+                  {
+                      "summary":  "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报 \u0026nbsp;\u0026nbsp; 东方财富",
+                      "image":  "images/fallback_16.png",
+                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报 - 东方财富",
+                      "tags":  [
+                                   "政策"
+                               ],
+                      "category":  "行业",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "政策",
+                      "link":  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IdU82aDltLXU3Z2twT0dxdE4yNUg1YUFYajUwNEtoaFlPUEg2cEpWLWFxZklxakZlbGJCTkFUTW4tT2FNR1BtN0wzRk80WUVOdlRkUFphSzlmMzZ0RUJwbnNFSQ?oc=5",
+                      "date":  "2026-12-19",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "南昌市市场监管局为汽车及装备产业链质量提升“把脉开方” \u0026nbsp;\u0026nbsp; 新浪财经_金融信息服务商",
+                      "image":  "images/fallback_17.png",
+                      "reason":  "行业级，官方发布，有新角度，聚焦政策",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "南昌市市场监管局为汽车及装备产业链质量提升“把脉开方” - 新浪财经_金融信息服务商",
+                      "tags":  [
+                                   "政策"
+                               ],
+                      "category":  "行业",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "政策",
+                      "link":  "https://news.google.com/rss/articles/CBMixwJBVV95cUxQc2UzNmxnLWYzZlpOSFFRZExLRVRyelJRbFllWWtMdEc4Wkktd1NpOVBCVnhlNHNzY0k2b2VmRVJSdER3ZHNoczFRU2Ixb25ua01SUGlKeHdPbk9sSGIxYzZQRWJabGl4OHRPcmtPdzMtQUptbjE5YmtPV1hnNmhNTEdIZ1ZMYmlfaWRTU0hBQXgwLVo3UmdIVjlkenNObVkwTjlmZmVRQlo1em5JZWlMalIwMVVYbk9IUnhxMEJBWTdxOEMzdlVYOXVTZ2NYZkZncW9zOW5fdWJNd2hMV1BsT0RIQ25PRlRTM3E1S0pSQU5HblZfMFlSQzJzNkV0eGE2WGtoWmJSd2xwYkdkME9Hd1FOTmVxekdVeGpxaElLYkJhVXRJdkswMWR5Z3pHeEFMTG83SktNMndOSG5wakJPM2FSZEpTM0k?oc=5",
+                      "date":  "2026-12-21",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估 \u0026nbsp;\u0026nbsp; 盖世汽车社区",
+                      "image":  "images/fallback_18.png",
+                      "reason":  "产品级，权威媒体，有新数据，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "Eclipse发布S-CORE 1.0车辆安全软件平台 通过ISO 26262功能安全流程评估 - 盖世汽车社区",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新车",
+                      "source":  "盖世/车东西/42号车库/新出行/电动邦",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kNTZJZnZUbVR0RUJWSUZkbjVIcTB6dlpFVTgtbS1DeENHemtKMUpCeG1HbHIzNjFFOXBqcWpwcDNzck9NYkhOWGtnS0ZFdnZC?oc=5",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "猫头鹰车志日报：市场承压结构分化 尊界召回补偿出炉 \u0026nbsp;\u0026nbsp; 汽车之家",
+                      "image":  "images/fallback_19.png",
+                      "reason":  "企业级，官方发布，有新角度，聚焦召回",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "猫头鹰车志日报：市场承压结构分化 尊界召回补偿出炉 - 汽车之家",
+                      "tags":  [
+                                   "召回"
+                               ],
+                      "category":  "行业",
+                      "source":  "工信部/中汽协/乘联会/市监总局",
+                      "gradeCategory":  "召回",
+                      "link":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1taE43T2Jic1M1eVBzblRPVXktbmhwTGNQcEp2dXFKaDNmYmhaZ0oyV3BiaGF3aTJvaHVQOENKdWk5a0pGRUFtSFlaM2VtNC0zNzJSWFRHaXQ1Ylk?oc=5",
+                      "date":  "2026-12-21",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "超2.5万辆尊界汽车被召回！车评人闫闯公开道歉：肯定懂车帝专业监督 \u0026nbsp;\u0026nbsp; 驱动之家",
+                      "image":  "images/fallback_20.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦召回",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "超2.5万辆尊界汽车被召回！车评人闫闯公开道歉：肯定懂车帝专业监督 - 驱动之家",
+                      "tags":  [
+                                   "召回"
+                               ],
+                      "category":  "行业",
+                      "source":  "懂车帝/太平洋汽车/易车",
+                      "gradeCategory":  "召回",
+                      "link":  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Rzd4V1ZOcEtLOEtjc1pKcXZBRlNGM0Y1Rlk0RTFSVEs2RWdEVUU5MVYxRy1sbzk5VVNEaWp3WU9NQ1B4am5JYXdzc3lRWkNkRjVaMTA1eDE?oc=5",
                       "date":  "2026-12-20",
                       "score":  3
                   },
                   {
-                      "summary":  "Tesla CEO Elon Musk has some \u0027splaining to do before Congress with the Cybercab being just the tip o",
-                      "image":  "images/fallback_25.png",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
-                      "lang":  "en",
+                      "summary":  "IT之家 12 月 23 日消息，丰田在一场技术研讨会后确认，首批全固态电池 仍计划于 2027 年至 2028 年间推出 。 项目已从研发阶段迈入生产线建设阶段，为商业化铺路。 长期以来，如何让固态",
+                      "image":  "images/e690441b463dpng",
+                      "reason":  "行业级，媒体报道，有新数据，聚焦技术",
+                      "lang":  "zh",
                       "tier":  "library",
-                      "title":  "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress",
+                      "title":  "千公里续航不是梦：丰田首批全固态电池最早明年量产，项目进入产线建设阶段",
                       "tags":  [
-                                   "Tesla"
+                                   "丰田",
+                                   "固态电池",
+                                   "电池"
+                               ],
+                      "category":  "新能源",
+                      "source":  "IT之家",
+                      "gradeCategory":  "技术",
+                      "link":  "https://www.ithome.com/1/046/019.htm",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "AIVA ME7开放预订：赛力斯与豆包合作打造AI汽车，预售价25万至35万元 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_22.png",
+                      "reason":  "企业级，权威媒体，有新角度，聚焦新车",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "AIVA ME7开放预订：赛力斯与豆包合作打造AI汽车，预售价25万至35万元 - 虎嗅网",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新车",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tNjNySE8xRkszc2FLQk1GajBfM2FaNGlKT3FtLV81ZDhWeDFCaktSb3dfbk9uMEp5Q1Z0M0NMNFdFSmEtaUptcmFVSUtmZ0FoUkdfVQ?oc=5",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "三部门通报尊界V800制动踏板断裂属设计验证不足，江淮汽车召回25321辆 \u0026nbsp;\u0026nbsp; 虎嗅网",
+                      "image":  "images/fallback_23.png",
+                      "reason":  "企业级，权威媒体，有新角度，聚焦召回",
+                      "lang":  "zh",
+                      "tier":  "library",
+                      "title":  "三部门通报尊界V800制动踏板断裂属设计验证不足，江淮汽车召回25321辆 - 虎嗅网",
+                      "tags":  [
+                                   "召回"
                                ],
                       "category":  "行业",
-                      "source":  "CleanTechnica",
-                      "gradeCategory":  "其他",
-                      "link":  "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/",
-                      "date":  "2026-12-18",
+                      "source":  "虎嗅/36氪/财新",
+                      "gradeCategory":  "召回",
+                      "link":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11OV9SaVlOMnUzZ2hQdGI4akFwUE1hSlpxUHRxM21GMzM3eVdMcXNJTmVIdWotX2pxX2xyY3hKVUFmODc0alI3Vm41VDhGWTlpRTFoNw?oc=5",
+                      "date":  "2026-12-19",
                       "score":  3
                   },
                   {
@@ -449,70 +417,36 @@
                       "score":  3
                   },
                   {
-                      "summary":  "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit \u0026nbsp;\u0026nbsp; Automotive N",
-                      "image":  "images/fallback_27.png",
-                      "reason":  "行业级，权威媒体，有新角度，聚焦政策",
+                      "summary":  "We chose the new vehicles that tug at our heartstrings—even with a price cap of $50K—and then config",
+                      "image":  "images/fallback_25.png",
+                      "reason":  "产品级，媒体报道，有新角度，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit - Automotive News",
+                      "title":  "How We’d Spec It: Good-Looking and Fun Cars That Are Actually Affordable",
                       "tags":  [
-                                   "政策"
+                                   "新车"
                                ],
                       "category":  "新能源",
-                      "source":  "Reuters/Bloomberg/Automotive News",
-                      "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQjNqQzFpTUFaVERhNTNxTFZZS2JmaDE3S1FWMUlzMmw3d21pYlFLRzVyTllmQ0hybG9NNFo4Qnk2blpJTFBZMGhuQmVWNVlGWnloWDVwa1Q3d0ZEbXpJZ1ZSMFYwb2t0WWZIM0NjMnM1MENKMzRmQnBXRUFxVzVBalR3?oc=5",
+                      "source":  "Car and Driver",
+                      "gradeCategory":  "新车",
+                      "link":  "https://www.caranddriver.com/news/a74653343/best-looking-fun-affordable-cars-build-price-spec/",
                       "date":  "2026-12-20",
                       "score":  3
                   },
                   {
-                      "summary":  "PACE, or Planta Automotiva do Ceará, produces the Chevrolet Spark EUV, Captiva electric vehicle (EV)",
-                      "image":  "images/fallback_28.png",
-                      "reason":  "企业级，媒体报道，有新数据，聚焦企业",
+                      "summary":  "European debut of next-generation all-electric sedan, codenamed E281, developed for the European mar",
+                      "image":  "images/fallback_26.png",
+                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "GM to acquire factory in Brazil and invest 1.4bn reais",
+                      "title":  "Geely Auto to show two upcoming models at Brussels Motor Show 2027",
                       "tags":  [
-                                   "企业"
+                                   "新车"
                                ],
-                      "category":  "新能源",
+                      "category":  "新车",
                       "source":  "Just Auto",
-                      "gradeCategory":  "企业",
-                      "link":  "https://www.just-auto.com/news/gm-acquire-factory-brazil-invest-1-4bn-reais/",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-                      "image":  "images/fallback_29.png",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-                      "tags":  [
-                                   "Tesla"
-                               ],
-                      "category":  "新能源",
-                      "source":  "TechCrunch",
-                      "gradeCategory":  "其他",
-                      "link":  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-                      "date":  "2026-12-08",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "I’ve seen it with my own eyes. Despite policy setbacks, the U.S. EV supply chain continues to soldie",
-                      "image":  "images/03264fb37adb.jpg",
-                      "reason":  "行业级，媒体报道，全网首发，聚焦政策",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "America\u0027s EV Revolution Is Happening Inside Its Factories",
-                      "tags":  [
-                                   "政策"
-                               ],
-                      "category":  "新能源",
-                      "source":  "InsideEVs",
-                      "gradeCategory":  "政策",
-                      "link":  "https://insideevs.com/features/818618/us-ev-supply-chain-gets-stronger/",
+                      "gradeCategory":  "新车",
+                      "link":  "https://www.just-auto.com/news/geely-auto-to-show-two-upcoming-models-at-brussels-motor-show-2027/",
                       "date":  "2026-12-21",
                       "score":  3
                   },
@@ -534,20 +468,105 @@
                       "score":  3
                   },
                   {
-                      "summary":  "Two days after Jaguar Land Rover filed a Federal Court claim seeking to block it, BYD has set a mid-",
-                      "image":  "images/fallback_32.png",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦销量",
+                      "summary":  "Oregon sues Milwaukie car dealer over misleading electric vehicle prices \u0026nbsp;\u0026nbsp; KOIN.com",
+                      "image":  "images/fallback_28.png",
+                      "reason":  "产品级，权威媒体，有新角度，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "BYD Ti 7 nears 400,000 sales as February Australia launch is set amid JLR lawsuit",
+                      "title":  "Oregon sues Milwaukie car dealer over misleading electric vehicle prices - KOIN.com",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新能源",
+                      "source":  "Reuters/Bloomberg/Automotive News",
+                      "gradeCategory":  "新车",
+                      "link":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19jVFZfT21KaEN2M194U3JlQWhUWUF5VmlrQ1FKd2NvZUtZdXRLZERZVnZUSThYeF83ZVR0NXd1X2JzT3NmSFBoQWdCdldta3dFdFpfMC1sd2ZYWDVVOGJIcXI4R01CZVI0TTY3TTJDN3J2MEs5QzM0RWdfc1dyczRkcUVaSklpaUIxR1NVendCSFlBVXFQRmpvWHRJRnFybW4yalBmOFM4Z9IBrwFBVV95cUxQd3dBaW1HclhTYTdKd1JOSm03TFAxVFE2a0ZXc0xLZjY0UzNhcm82bG9hOEhsZ01aUnY4ZElGMEVQOWdQQWdQeHJzalFXZjVkNjk4TkZCRXQ4cjdZczlMWHIydmdDNktoaW5wYjFXNmFadGRYQXFKWV9aaUpsNGxtdUxPenB3RjlnTEdVOGtaUHFfRGdrNXJYTHVlS0o3bUVQeW5VWFotbkUtSWd6eURF?oc=5",
+                      "date":  "2026-12-18",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "Tesla CEO Elon Musk has some \u0027splaining to do before Congress with the Cybercab being just the tip o",
+                      "image":  "images/fallback_29.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress",
+                      "tags":  [
+                                   "Tesla"
+                               ],
+                      "category":  "行业",
+                      "source":  "CleanTechnica",
+                      "gradeCategory":  "其他",
+                      "link":  "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/",
+                      "date":  "2026-12-18",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "The 2027 model year Zeekr 001 will launch in China on January 8 to fight for market share with the s",
+                      "image":  "images/fallback_30.png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "2027 Zeekr 001 to launch on January 8 to oppose the next-gen Nio ET5 Touring",
+                      "tags":  [
+                                   "NIO"
+                               ],
+                      "category":  "新车",
+                      "source":  "CarNewsChina",
+                      "gradeCategory":  "新车",
+                      "link":  "https://carnewschina.com/2026/12/21/2027-zeekr-001-to-launch-on-january-8-to-oppose-the-next-gen-nio-et5-touring/",
+                      "date":  "2026-12-21",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,”",
+                      "image":  "images/79f4cfecb4b1.jpg",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
                       "tags":  [
                                    "BYD"
                                ],
                       "category":  "新车",
-                      "source":  "CarNewsChina",
+                      "source":  "Electrek",
+                      "gradeCategory":  "新车",
+                      "link":  "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
+                      "date":  "2026-12-11",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "The move marks the latest legal clash between the 2 automakers over the model, following an EU sales",
+                      "image":  "images/df77fd62fd9d.jpg",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦销量",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "BYD\u0027s legal battle with Jaguar Land Rover escalates to Australia, threatening Ti7 launch",
+                      "tags":  [
+                                   "BYD"
+                               ],
+                      "category":  "新车",
+                      "source":  "CnEVPost",
                       "gradeCategory":  "销量",
-                      "link":  "https://carnewschina.com/2026/12/20/byd-ti-7-february-2027-launch-in-australia-jlr-lawsuit/",
-                      "date":  "2026-12-20",
+                      "link":  "https://cnevpost.com/2026/12/18/byd-legal-battle-jlr-australia-ti7/?ref=rss",
+                      "date":  "2026-12-18",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging",
+                      "image":  "images/fallback_33.png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "Uber launches EV charging features to get more drivers to go electric",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新车",
+                      "source":  "TechCrunch",
+                      "gradeCategory":  "新车",
+                      "link":  "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+                      "date":  "2026-12-10",
                       "score":  3
                   },
                   {
@@ -568,6 +587,41 @@
                       "score":  3
                   },
                   {
+                      "summary":  "Xpeng officially launched the Yoyo L4 robotaxi service in China. Public rights became available with",
+                      "image":  "images/fallback_35.png",
+                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "Xpeng officially launched Yoyo L4 robotaxi service in China",
+                      "tags":  [
+                                   "Robotaxi",
+                                   "Xpeng"
+                               ],
+                      "category":  "新车",
+                      "source":  "CarNewsChina",
+                      "gradeCategory":  "新车",
+                      "link":  "https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china/",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "Kia is preparing to launch its first hydrogen fuel-cell electric vehicle based on its Carnival miniv",
+                      "image":  "images/62196bf5150d.jpg",
+                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
+                      "tags":  [
+                                   "新车"
+                               ],
+                      "category":  "新车",
+                      "source":  "Electrek",
+                      "gradeCategory":  "新车",
+                      "link":  "https://electrek.co/2026/12/14/kias-first-hydrogen-powered-ev-carnival-images/",
+                      "date":  "2026-12-14",
+                      "score":  3
+                  },
+                  {
                       "summary":  "The Nio main brand is abandoning its all-dual-motor AWD strategy for the first time, compromising am",
                       "image":  "images/7dc2f07a63bc.jpg",
                       "reason":  "产品级，媒体报道，全网首发，聚焦企业",
@@ -580,98 +634,118 @@
                       "category":  "行业",
                       "source":  "CnEVPost",
                       "gradeCategory":  "企业",
-                      "link":  "https://cnevpost.com/2026/12/18/nio-new-et5t-breaks-brand-tradition-with-single-motor-variant/",
+                      "link":  "https://cnevpost.com/2026/12/18/nio-new-et5t-breaks-brand-tradition-with-single-motor-variant/?ref=rss",
                       "date":  "2026-12-18",
                       "score":  3
                   },
                   {
-                      "summary":  "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and",
-                      "image":  "images/86b49216e393.jpg",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
+                      "summary":  "VinFast continues to develop its network of aftersales partners as a key pillar of its ‘comprehensiv",
+                      "image":  "images/fallback_38.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦销量",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Podcast: Rivian autonomy, Lucid Gravity GT-S, Tesla-SpaceX merger fails, and more",
+                      "title":  "VinFast steps up international EV aftersales partnerships",
                       "tags":  [
-                                   "Tesla"
+                                   "销量"
                                ],
-                      "category":  "行业",
-                      "source":  "Electrek",
-                      "gradeCategory":  "其他",
-                      "link":  "https://electrek.co/2026/12/11/podcast-rivian-autonomy-lucid-gravity-gt-s-tesla-spacex-merger-fails-and-more/",
-                      "date":  "2026-12-11",
+                      "category":  "新能源",
+                      "source":  "Just Auto",
+                      "gradeCategory":  "销量",
+                      "link":  "https://www.just-auto.com/news/vinfast-steps-up-international-ev-aftersales-partnerships/",
+                      "date":  "2026-12-22",
                       "score":  3
                   },
                   {
-                      "summary":  "Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says \u0026nbsp;\u0026nbsp",
-                      "image":  "images/fallback_36.png",
-                      "reason":  "企业级，权威媒体，有新角度，聚焦政策",
+                      "summary":  "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+                      "image":  "images/fallback_39.png",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦技术",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says - Reuters",
+                      "title":  "Uber and WeRide expand self-driving vehicle partnership to London",
+                      "tags":  [
+                                   "技术"
+                               ],
+                      "category":  "智能驾驶",
+                      "source":  "TechCrunch",
+                      "gradeCategory":  "技术",
+                      "link":  "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+                      "date":  "2026-12-22",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "EU, UK avert billions in EV tariffs with last-minute deal on rules of origin \u0026nbsp;\u0026nbsp; Automotive",
+                      "image":  "images/fallback_40.png",
+                      "reason":  "行业级，权威媒体，有新角度，聚焦政策",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "EU, UK avert billions in EV tariffs with last-minute deal on rules of origin - Automotive News",
                       "tags":  [
                                    "政策"
                                ],
-                      "category":  "行业",
+                      "category":  "新能源",
                       "source":  "Reuters/Bloomberg/Automotive News",
                       "gradeCategory":  "政策",
-                      "link":  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTFXTVhIaUd6Nm5HakxnRk1pSjJ6VTRJUk5QQmFOS0R3eGRfODVvLWhMdk85MWFoQ0pIRkphVlRNYmZCcHNONGZaZXRLNlFQd0M0Njh0QmdIQmFfU1pPaGI5b1NLV2tadGQzSW9RRGdzcS1aa0hjNWtCMW13QWpfWHpqa3YtcEs2QjNaUU5ocGZfeXdDNElaNk14RmFXOTFKY2JsRjV5VXloLVJwUGdHY1ZSSnJOYUxMZ29QOVFqeGVrRnhEVUpB?oc=5",
-                      "date":  "2026-12-15",
+                      "link":  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQjNqQzFpTUFaVERhNTNxTFZZS2JmaDE3S1FWMUlzMmw3d21pYlFLRzVyTllmQ0hybG9NNFo4Qnk2blpJTFBZMGhuQmVWNVlGWnloWDVwa1Q3d0ZEbXpJZ1ZSMFYwb2t0WWZIM0NjMnM1MENKMzRmQnBXRUFxVzVBalR3?oc=5",
+                      "date":  "2026-12-20",
                       "score":  3
                   },
                   {
-                      "summary":  "Official images show the all-new ET5T features a ceiling-mounted rear entertainment screen and a dra",
-                      "image":  "images/d644d757029c.jpg",
+                      "summary":  "The move means Xpeng is following in the footsteps of Nio and Li Auto by seeking independent funding",
+                      "image":  "images/7240fe788951.jpg",
+                      "reason":  "企业级，媒体报道，有新角度，聚焦技术",
+                      "lang":  "en",
+                      "tier":  "library",
+                      "title":  "Xpeng reportedly spinning off Turing chip unit, following Nio and Li Auto in seeking external funding",
+                      "tags":  [
+                                   "NIO",
+                                   "Xpeng",
+                                   "Li Auto"
+                               ],
+                      "category":  "技术",
+                      "source":  "CnEVPost",
+                      "gradeCategory":  "技术",
+                      "link":  "https://cnevpost.com/2026/12/18/xpeng-spinning-off-turing-chip-unit-external-funding/?ref=rss",
+                      "date":  "2026-12-18",
+                      "score":  3
+                  },
+                  {
+                      "summary":  "Denza Z: BYD\u0027s 6:50.964 Nürburgring record holder goes on sale in China next week. The post BYD\u0026#821",
+                      "image":  "images/fallback_42.png",
                       "reason":  "产品级，媒体报道，有新数据，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Nio reveals interior details of all-new ET5T ahead of Nio Day 2026",
+                      "title":  "BYD’s Denza Z to launch in China on December 29 after taking Nürburgring production EV record",
                       "tags":  [
-                                   "NIO"
+                                   "BYD"
                                ],
                       "category":  "新车",
-                      "source":  "CnEVPost",
+                      "source":  "CarNewsChina",
                       "gradeCategory":  "新车",
-                      "link":  "https://cnevpost.com/2026/12/18/nio-reveals-interior-details-all-new-et5t/",
-                      "date":  "2026-12-18",
+                      "link":  "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
+                      "date":  "2026-12-22",
                       "score":  3
                   },
                   {
-                      "summary":  "Oregon sues Milwaukie car dealer over misleading electric vehicle prices \u0026nbsp;\u0026nbsp; KOIN.com",
-                      "image":  "images/fallback_38.png",
-                      "reason":  "产品级，权威媒体，有新角度，聚焦新车",
+                      "summary":  "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Dr",
+                      "image":  "images/fallback_43.png",
+                      "reason":  "企业级，媒体报道，有新数据，聚焦企业",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "Oregon sues Milwaukie car dealer over misleading electric vehicle prices - KOIN.com",
+                      "title":  "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
                       "tags":  [
-                                   "新车"
+                                   "FSD",
+                                   "Tesla"
                                ],
-                      "category":  "新能源",
-                      "source":  "Reuters/Bloomberg/Automotive News",
-                      "gradeCategory":  "新车",
-                      "link":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19jVFZfT21KaEN2M194U3JlQWhUWUF5VmlrQ1FKd2NvZUtZdXRLZERZVnZUSThYeF83ZVR0NXd1X2JzT3NmSFBoQWdCdldta3dFdFpfMC1sd2ZYWDVVOGJIcXI4R01CZVI0TTY3TTJDN3J2MEs5QzM0RWdfc1dyczRkcUVaSklpaUIxR1NVendCSFlBVXFQRmpvWHRJRnFybW4yalBmOFM4Z9IBrwFBVV95cUxQd3dBaW1HclhTYTdKd1JOSm03TFAxVFE2a0ZXc0xLZjY0UzNhcm82bG9hOEhsZ01aUnY4ZElGMEVQOWdQQWdQeHJzalFXZjVkNjk4TkZCRXQ4cjdZczlMWHIydmdDNktoaW5wYjFXNmFadGRYQXFKWV9aaUpsNGxtdUxPenB3RjlnTEdVOGtaUHFfRGdrNXJYTHVlS0o3bUVQeW5VWFotbkUtSWd6eURF?oc=5",
-                      "date":  "2026-12-18",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "European debut of next-generation all-electric sedan, codenamed E281, developed for the European mar",
-                      "image":  "images/fallback_39.png",
-                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "Geely Auto to show two upcoming models at Brussels Motor Show 2027",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "Just Auto",
-                      "gradeCategory":  "新车",
-                      "link":  "https://www.just-auto.com/news/geely-auto-to-show-two-upcoming-models-at-brussels-motor-show-2027/",
-                      "date":  "2026-12-21",
+                      "category":  "行业",
+                      "source":  "TechCrunch",
+                      "gradeCategory":  "企业",
+                      "link":  "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+                      "date":  "2026-12-09",
                       "score":  3
                   },
                   {
                       "summary":  "New tariffs are avoided, but there is a two-year timeframe for the latest agreement.",
-                      "image":  "images/fallback_40.png",
+                      "image":  "images/fallback_44.png",
                       "reason":  "行业级，媒体报道，有新角度，聚焦政策",
                       "lang":  "en",
                       "tier":  "library",
@@ -687,88 +761,20 @@
                       "score":  3
                   },
                   {
-                      "summary":  "Stellantis CEO Antonio Filosa was supposed to give the keynote speech. New product announcements wer",
-                      "image":  "images/612108931951.jpg",
-                      "reason":  "企业级，媒体报道，有新数据，聚焦其他",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
-                      "tags":  [
-                                   "其他"
-                               ],
-                      "category":  "行业",
-                      "source":  "InsideEVs",
-                      "gradeCategory":  "其他",
-                      "link":  "https://insideevs.com/news/819634/stellantis-pulls-out-of-ces/",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "BYD found a new way to make its new luxury electric SUV stand out. The third-generation Tang debuts ",
-                      "image":  "images/fa85684ddd8f.jpg",
+                      "summary":  "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electr",
+                      "image":  "images/fallback_45.png",
                       "reason":  "产品级，媒体报道，全网首发，聚焦新车",
                       "lang":  "en",
                       "tier":  "library",
-                      "title":  "BYD’s new Tang SUV can launch a drone from its roof",
-                      "tags":  [
-                                   "BYD"
-                               ],
-                      "category":  "新车",
-                      "source":  "Electrek",
-                      "gradeCategory":  "新车",
-                      "link":  "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/",
-                      "date":  "2026-12-09",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "First left-hand-drive Freelander 8 SUVs leave China for a January 2027 UAE launch, swapping the 610 ",
-                      "image":  "images/fallback_43.png",
-                      "reason":  "产品级，媒体报道，全网首发，聚焦新车",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "First Freelander 8 SUVs leave China for UAE launch in January 2027",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "CarNewsChina",
-                      "gradeCategory":  "新车",
-                      "link":  "https://carnewschina.com/2026/12/21/first-freelander-8-suvs-leave-china-for-uae-middle-east-launch/",
-                      "date":  "2026-12-21",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging",
-                      "image":  "images/fallback_44.png",
-                      "reason":  "产品级，媒体报道，有新数据，聚焦新车",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "Uber launches EV charging features to get more drivers to go electric",
-                      "tags":  [
-                                   "新车"
-                               ],
-                      "category":  "新车",
-                      "source":  "TechCrunch",
-                      "gradeCategory":  "新车",
-                      "link":  "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-                      "date":  "2026-12-10",
-                      "score":  3
-                  },
-                  {
-                      "summary":  "Wuhan hopes Nio will deepen cooperation in vehicle R\u0026#038;D, smart cockpits, power batteries, and ch",
-                      "image":  "images/b8198d45933c.jpg",
-                      "reason":  "企业级，媒体报道，有新角度，聚焦其他",
-                      "lang":  "en",
-                      "tier":  "library",
-                      "title":  "Wuhan mayor meets Nio CEO William Li ahead of Nio Day 2026",
+                      "title":  "The NIO All-New ET5T Unveiled, Starting at RMB 278,800 ($41,575)",
                       "tags":  [
                                    "NIO"
                                ],
-                      "category":  "行业",
-                      "source":  "CnEVPost",
-                      "gradeCategory":  "其他",
-                      "link":  "https://cnevpost.com/2026/12/18/wuhan-mayor-meets-nio-william-li/",
-                      "date":  "2026-12-18",
+                      "category":  "新车",
+                      "source":  "CleanTechnica",
+                      "gradeCategory":  "新车",
+                      "link":  "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
+                      "date":  "2026-12-22",
                       "score":  3
                   }
               ]
